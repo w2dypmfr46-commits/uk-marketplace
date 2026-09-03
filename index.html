@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silver Flare — Streetwear</title>
+  <meta name="description" content="Silver Flare — modern streetwear with a clean metallic edge.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#home">SILVER<span>FLARE</span></a>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn">Bag <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <p class="eyebrow">NEW DROP · 2026</p>
+        <h1>MAKE YOUR<br><em>OWN FLARE.</em></h1>
+        <p class="hero-copy">Clean silhouettes. Silver details. Everyday streetwear made to stand out.</p>
+        <a class="button" href="#shop">SHOP THE DROP</a>
+      </div>
+      <div class="hero-art" aria-label="Silver Flare abstract fashion graphic">
+        <div class="orb"></div><div class="flare"></div><div class="word">SF</div>
+      </div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="section-head">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>THE FLARE DROP</h2></div>
+        <p>Small collection. Big energy.</p>
+      </div>
+      <div class="products">
+        <article class="product" data-name="Silver Flare Hoodie" data-price="48">
+          <div class="product-img hoodie"><span>SF</span></div>
+          <div class="product-info"><h3>Silver Flare Hoodie</h3><p>Oversized fit · Graphite</p><strong>£48</strong></div>
+          <button class="add">ADD TO BAG</button>
+        </article>
+        <article class="product" data-name="Flare Logo Tee" data-price="28">
+          <div class="product-img tee"><span>SILVER<br>FLARE</span></div>
+          <div class="product-info"><h3>Flare Logo Tee</h3><p>Relaxed fit · Black</p><strong>£28</strong></div>
+          <button class="add">ADD TO BAG</button>
+        </article>
+        <article class="product" data-name="Chrome Track Jacket" data-price="65">
+          <div class="product-img jacket"><span>SF</span></div>
+          <div class="product-info"><h3>Chrome Track Jacket</h3><p>Lightweight · Silver</p><strong>£65</strong></div>
+          <button class="add">ADD TO BAG</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="banner">
+      <p>BUILT FOR YOUR NEXT MOVE</p>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="eyebrow">OUR IDEA</p>
+      <h2>WEAR THE<br><em>MOMENT.</em></h2>
+      <p>Silver Flare is a fictional starter clothing brand concept built around confidence, clean design and a futuristic streetwear feel. Start small, test your designs, and build the collection around what people love.</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>LET'S TALK.</h2>
+      <form id="contactForm">
+        <input required type="text" placeholder="Your name">
+        <input required type="email" placeholder="Your email">
+        <textarea required placeholder="Your message"></textarea>
+        <button class="button" type="submit">SEND MESSAGE</button>
+      </form>
+    </section>
+  </main>
+
+  <aside class="cart" id="cart">
+    <div class="cart-head"><h2>Your Bag</h2><button id="closeCart">×</button></div>
+    <div id="cartItems"><p class="empty">Your bag is empty.</p></div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">£0</strong></div>
+    <button class="button full" id="checkout">CHECKOUT</button>
+    <small>Demo checkout — connect a payment provider before selling.</small>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer>
+    <div class="logo">SILVER<span>FLARE</span></div>
+    <p>© 2026 Silver Flare. Starter website concept.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
